@@ -1,12 +1,10 @@
 .container {
     max-width: 1350px;
     margin: auto;
-    padding: 0 32px;
-    background-color: aliceblue;
+    padding: 0 30px; 
 }
 
 body {
-    font-family: "Roboto", sans-serif;
     margin: 0;
     padding: 40px 0;
 }
@@ -35,7 +33,7 @@ body {
     flex-wrap: wrap;
     gap: 37px;
     max-width: 1271px;
-    margin: 0 auto;
+    margin-bottom: 105px;
 }
 
 .card {
